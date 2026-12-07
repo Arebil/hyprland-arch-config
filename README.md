@@ -1,7 +1,8 @@
 # hypr config for Arch Linux
 
 ## Arch Linux
-- [Installation Guide](https://wiki.archlinux.org/title/Installation_guide)  
+- [Installation Guide](https://wiki.archlinux.org/title/Installation_guide)  z
+- [Installation of packages](https://wiki.archlinux.org/title/Help:Reading#Installation_of_packages)
 - [Other ways to install Zed on Linux](https://zed.dev/docs/linux#other-ways-to-install-zed-on-linux)  
 - [How to install Zen Browser on Arch](https://gustawdaniel.com/notes/how-to-install-zen-browser-on-arch/)
 - [Rofi Configuration for Linux](https://keepfloyding.github.io/posts/rofi-config-on-linux/)
@@ -22,7 +23,7 @@ zeditor .config
 ```
 ### Open Firefox
 ```bash
-Firefox & disown
+firefox & disown
 ```
 ### Open Zen Browser
 ```bash
@@ -79,3 +80,22 @@ makepkg -si
 ```bash
 yay -S bibata-cursor-theme
 ```
+
+### VSCode
+- https://aur.archlinux.org/packages/visual-studio-code-bin
+- https://code.visualstudio.com/docs/setup/linux
+
+git clone https://aur.archlinux.org/visual-studio-code-bin.git
+
+cd visual-studio-code-bin/
+
+makepkg -si
+
+
+## keyboard commands
+WIN+Q open terminal
+WIN+2 open 2nd window
+WIN+3 open 3rd window
+WIN+c close terminal
+crtl+q close app
+WIN+shift+3 move window
